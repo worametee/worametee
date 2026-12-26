@@ -2,7 +2,7 @@
 
 ## Tech I use
 
-[![Skills](https://gitshine.com/skills?i=html,css,javascript,swift,python,c%2B%2B,git)](https://gitshine.com/widgets)
+[![Skills](https://gitshine.com/skills?i=html,css,javascript,swift,python,c%2B%2B,git,github,nodejs,firebase)](https://gitshine.com/widgets)
 
 ## My GitHub
 
