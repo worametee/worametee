@@ -19,3 +19,5 @@ Technology Excellent Program's Student Gen 3 @ The Prince Royal's College
 <b>My GitHub Stats</b>
 
 <a href="http://www.github.com/worametee"><img src="https://github-readme-streak-stats.herokuapp.com/?user=worametee&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+
+[![worametee's GitHub stats](https://gitshine.com/card/worametee)](https://gitshine.com/stats/worametee)
